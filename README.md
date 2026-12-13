@@ -1,3 +1,7 @@
+**_the live service was sunsetted in December 2026_**
+
+All clients should be consuming the Metro API directly
+
 # madison-metro-api-proxy
 Lightweight proxy for the Madison Metro API service
 
